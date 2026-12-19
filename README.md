@@ -85,7 +85,7 @@ All user-specified timing constraints are met with **0 failing endpoints**:
 ### Hardware Artifacts & Visuals
 
  FPGA Device Placement 
- [Device View](pic/implementation/device.png) 
+ ![Device View](pic/implementation/device.png) 
 
 * **Bitstream Generation:** Completed cleanly (`write_bitstream Complete`) with **0 errors** and **0 critical warnings** in the Vivado Messages tab.
 
